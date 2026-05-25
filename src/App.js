@@ -25,7 +25,6 @@ const T = {
 
 const DIAS = ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'];
 const CATEGORIAS = ['Gastronomía', 'Salud', 'Ropa', 'Automotor', 'Entretenimiento', 'Servicios', 'Otro'];
-const ADMIN_EMAIL = 'tu@email.com'; // Cambiá por tu email de admin
 
 const styles = {
   root: { minHeight: '100vh', backgroundColor: T.bg, color: T.text, fontFamily: "'Segoe UI', sans-serif" },
